@@ -1,0 +1,24 @@
+# Generated test images (recreate with: python images/make_panorama_tests.py images/panorama.jpg images)
+images/img_*.png
+images/test_*.png
+test_images/
+
+# Grayscale output images
+output_images/
+results/*.png
+results/*.jpg
+
+# Compiled programs
+grayscale_seq
+grayscale_cuda
+grayscale_omp
+grayscale_mpi
+*.exe
+*.o
+*.obj
+
+# Editor / OS clutter
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
